@@ -370,8 +370,7 @@ def main():
 
         else:
             print("Invalid choice. Try again.")
-            python -m unittest discover -s tests -v
-
-
+        
 if __name__ == "__main__":
     main()
+        python -m unittest discover -s tests -v
