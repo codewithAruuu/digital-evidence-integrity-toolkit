@@ -64,3 +64,23 @@ ARPITA CHAKRABORTY
 
 Created as a cybersecurity and digital forensics
 learning project.
+
+## Automated Testing
+
+Automated unit tests are implemented using Python's built-in unittest framework.
+
+### Test Coverage
+- SHA-256 hash generation
+- Hash consistency for unchanged files
+- Detection of modified file contents
+- File metadata collection
+
+### Run Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+### Test Results
+
+Four automated unit tests passed locally.
