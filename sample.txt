@@ -1,5 +1,0 @@
-This is a sample digital evidence file.
-Project: Digital Evidence Integrity Toolkit
-Purpose: Educational testing only.
-
-
